@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404: Santa Found!</title>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snowBack"></canvas>
+
+<svg id="scene" viewBox="0 0 1672 941" preserveAspectRatio="xMidYMax meet">
+<defs>
+  <radialGradient id="glow"><stop offset=".45" stop-color="#ffe9a8" stop-opacity=".7"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="red" x1="0" x2="1"><stop stop-color="#a80f22"/><stop offset=".5" stop-color="#e3262f"/><stop offset="1" stop-color="#a80f22"/></linearGradient>
+  <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f1ecff"/><stop offset="1" stop-color="#8f8fd6"/></linearGradient>
+</defs>
+
+<g id="stars"></g>
+<g id="moon">
+<circle cx="1375" cy="165" r="240" fill="url(#glow)"/>
+<circle cx="1375" cy="165" r="135" fill="#ffedc0"/>
+<g fill="#f3d99c" opacity=".6"><circle cx="1330" cy="125" r="28"/><circle cx="1425" cy="205" r="36"/><circle cx="1410" cy="100" r="15"/></g>
+</g>
+
+<g id="sleigh" fill="#2b1420">
+  <path d="M1150 215q10 45 55 40l40-12 5-30-35 10-30-8-10-25z" fill="#d7263d" stroke="#ffd34d" stroke-width="4"/>
+  <path d="M1140 265h100q20-5 12-20" fill="none" stroke="#ffd34d" stroke-width="6"/>
+  <path d="M1180 230l5-25h30l10 25z" fill="#e3262f"/><circle cx="1200" cy="195" r="15" fill="#f6b99a"/><circle cx="1203" cy="207" r="12" fill="#fff"/><path d="M1185 188l12-30 20 28z" fill="#e3262f"/><circle cx="1197" cy="158" r="6" fill="#fff"/>
+  <path d="M1235 222L1470 135" stroke="#ffd34d" stroke-width="3"/>
+  <g id="deer"></g>
+</g>
+
+<path d="M-900 720L100 560 330 690 640 540 930 700 1180 570 1420 690 1672 560 2600 720V1400H-900z" fill="#343b86"/>
+<g id="pines"></g>
+<path d="M-900 790Q300 700 800 790T1672 740T2600 790V1400H-900z" fill="url(#snow)"/>
+
+<!-- Cottage -->
+<g id="cottage">
+  <path d="M1500 560v-110h55v150" fill="#8a3b32"/><rect x="1490" y="435" width="75" height="22" rx="10" fill="#f1ecff"/>
+  <g id="smoke" fill="#dcd8f5"></g>
+  <path d="M1250 610h370v170h-370z" fill="#6b3a24"/>
+  <path d="M1190 650L1365 450 1660 650z" fill="#7d452a"/>
+  <path d="M1175 650L1365 440 1670 645l-25 15-280-175-165 185z" fill="#f1ecff"/>
+  <g class="window" fill="#ffd36b" stroke="#8a4a20" stroke-width="7">
+    <circle cx="1362" cy="575" r="30"/><path d="M1270 675h50v60h-50zM1400 670h55v60h-55zM1540 670h55v60h-55z"/>
+  </g>
+  <rect x="1475" y="680" width="52" height="100" rx="6" fill="#3f2015"/>
+  <circle cx="1350" cy="680" r="30" fill="none" stroke="#2f7a3d" stroke-width="18"/><path d="M1335 700l15 12 15-12v25l-15-10-15 10z" fill="#d7263d"/>
+</g>
+<g id="sign" transform="rotate(3 1510 800)">
+  <path d="M1495 735h25v200h-25z" fill="#5a3019"/>
+  <rect x="1400" y="765" width="215" height="105" rx="12" fill="#8b5130"/>
+  <text class="hand" x="1507" y="810">Believe in</text><text class="hand" x="1507" y="848">the Magic ♡</text>
+</g>
+
+<!-- Tree and gifts -->
+<g id="tree">
+  <path d="M175 750h50v80h-50z" fill="#5a3019"/>
+  <path d="M200 340L295 480H250L350 620H290L400 770H0L110 620H55L150 480H110z" fill="#1f6b47" stroke="#f1ecff" stroke-width="7" stroke-linejoin="round"/>
+  <g id="decor"></g>
+  <path d="M200 290l15 35 38 3-29 25 10 38-34-21-34 21 10-38-29-25 38-3z" fill="#ffd34d"/>
+  <g id="gifts"></g>
+</g>
+
+<!-- Santa -->
+<g id="santa">
+  <path d="M640 570Q450 620 445 800Q440 960 610 955Q740 940 700 760L680 590z" fill="#7a4326"/>
+  <g id="sackGifts"></g>
+  <path d="M690 590Q820 540 970 600L1050 960H640z" fill="url(#red)"/>
+  <path d="M795 610h55l10 350h-70z" fill="#fff4ee"/>
+  <path d="M660 750Q820 790 1005 745l8 58Q830 850 652 808z" fill="#26151b"/>
+  <rect x="790" y="755" width="90" height="72" rx="10" fill="none" stroke="#ffc247" stroke-width="15"/>
+  <path d="M700 610Q580 640 610 750L720 720z" fill="url(#red)"/>
+  <ellipse cx="715" cy="648" rx="55" ry="42" fill="#3d2018"/>
+  <g id="arm">
+    <path d="M940 600Q1020 590 1055 480l75 25Q1100 670 960 700z" fill="url(#red)"/>
+    <path d="M1055 470q-35-60 0-80l15 25q0-55 25-55t20 45q25-30 40-10t-15 100z" fill="#3d2018"/>
+    <path d="M1047 478L1133 503" stroke="#fff4ee" stroke-width="42" stroke-linecap="round"/>
+  </g>
+  <g id="head">
+    <circle cx="820" cy="460" r="112" fill="#f6b99a"/>
+    <g id="beard" fill="#fdf8ff"></g>
+    <g class="eye" fill="#2b1420"><ellipse cx="778" cy="443" rx="10" ry="14"/><ellipse cx="862" cy="443" rx="10" ry="14"/></g>
+    <g fill="none" stroke="#7a4a3a" stroke-width="5"><circle cx="778" cy="445" r="34"/><circle cx="862" cy="445" r="34"/><path d="M812 440q8-8 16 0"/></g>
+    <path d="M750 398q25-22 55-4M838 394q30-18 55 4" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/>
+    <g fill="#ee7f7a" opacity=".7"><ellipse cx="742" cy="480" rx="26" ry="17"/><ellipse cx="898" cy="480" rx="26" ry="17"/></g>
+    <path d="M775 515q45 80 90 0z" fill="#8c1c2c"/>
+    <path d="M820 505q-40-30-90 15q45 30 90 0q45 30 90 0q-50-45-90-15z" fill="#fff"/>
+    <ellipse cx="820" cy="486" rx="28" ry="23" fill="#ee8c7c"/>
+    <path d="M715 390Q730 270 850 300Q900 310 935 390Q820 345 715 390z" fill="url(#red)"/>
+    <path d="M760 320Q660 300 600 420l45 15q35-60 90-50z" fill="url(#red)"/>
+    <circle cx="615" cy="440" r="38" fill="#fff"/>
+    <path d="M712 395Q820 335 938 395" fill="none" stroke="#fff4ee" stroke-width="48" stroke-linecap="round"/>
+  </g>
+</g>
+
+<ellipse id="mound" cx="830" cy="1050" rx="900" ry="150" fill="url(#snow)" display="none"/>
+
+<!-- Titles -->
+<g id="titles" transform="rotate(-6 420 180)" class="title">
+  <text class="pixel" x="190" y="135">404:</text>
+  <text class="main" x="130" y="235" textLength="610" lengthAdjust="spacingAndGlyphs">SANTA FOUND!</text>
+  <path d="M260 270q200-45 390-10" fill="none" stroke="#e3262f" stroke-width="13" stroke-linecap="round"/>
+  <text class="hand" x="480" y="315">Merry Christmas! ♡</text>
+</g>
+
+<g id="hoho" role="button" tabindex="0" aria-label="Ho ho ho">
+  <rect x="695" y="825" width="285" height="70" rx="35"/>
+  <text class="hand" x="837" y="872">Ho Ho Ho! ▷</text>
+</g>
+<text id="greeting" class="hand" x="1110" y="360"></text>
+</svg>
+
+<canvas id="snowFront"></canvas>
+<button id="play">▶ Play as Santa</button>
+<canvas id="game"></canvas>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="script.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

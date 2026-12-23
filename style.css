@@ -1,0 +1,30 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { height: 100vh; height: 100dvh; overflow: hidden; background: linear-gradient(#070d33, #1d2a75 60%, #56509f); }
+#scene, canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+#scene { overflow: visible; }
+canvas { pointer-events: none; }
+
+text { font-family: 'Mountains of Christmas', cursive; font-weight: 700; }
+.hand { font-size: 36px; fill: #fff6e6; text-anchor: middle; }
+.pixel { font: 70px 'Press Start 2P', monospace; fill: #fff; }
+.main { font-size: 112px; fill: #fff1cf; }
+.title { filter: drop-shadow(0 0 8px #ffa53b); animation: glow 2s ease-in-out infinite alternate; }
+@keyframes glow { to { filter: drop-shadow(0 0 22px #ff7a3b); } }
+
+.light { animation: blink 1.4s ease-in-out infinite alternate; filter: drop-shadow(0 0 6px #ffc857); }
+@keyframes blink { to { opacity: .35; } }
+.window { animation: flicker 3s ease-in-out infinite alternate; filter: drop-shadow(0 0 18px #ffb03b); }
+@keyframes flicker { 50% { opacity: .85; } }
+.eye ellipse { transform-box: fill-box; transform-origin: center; animation: wink 4s infinite; }
+@keyframes wink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+
+#hoho { cursor: pointer; transition: filter .2s; }
+#hoho rect { fill: #8f1524; stroke: #ffb37a; stroke-width: 5; }
+#hoho:hover, #hoho:focus-visible { filter: drop-shadow(0 0 18px #ff8a3b) brightness(1.25); outline: none; }
+
+#stars .light { filter: none; }
+#play { position: fixed; right: 16px; bottom: 16px; z-index: 5; padding: 14px 22px; border: 3px solid #fff1cf; border-radius: 40px; background: #1f7a4d; color: #fff; font: 14px 'Press Start 2P', monospace; cursor: pointer; animation: pulse 1s infinite alternate; }
+@keyframes pulse { to { transform: scale(1.08); box-shadow: 0 0 24px #7dffb0; } }
+#game { display: none; z-index: 10; pointer-events: auto; touch-action: none; cursor: pointer; }
+@media (max-width: 700px), (max-height: 500px) { #play { font-size: 10px; padding: 10px 14px; bottom: calc(12px + env(safe-area-inset-bottom)); } }
+@media (orientation: portrait) { #play { right: auto; left: 50%; translate: -50%; white-space: nowrap; } }
